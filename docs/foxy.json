@@ -1,0 +1,382 @@
+{
+  "name": "Foxy",
+  "alternateName": "فاکسی",
+  "type": "VPN client",
+  "source": "https://github.com/foxynetapp",
+  "pages": {
+    "fa": "https://foxynetapp.github.io/",
+    "en": "https://foxynetapp.github.io/en/"
+  },
+  "includesServers": false,
+  "freeClient": true,
+  "platforms": [
+    {
+      "id": "android",
+      "requirements": "Android 8.0 or newer",
+      "source": "https://github.com/foxynetapp/android",
+      "version": "v1.2.0",
+      "publishedAt": "2026-12-17T16:24:18Z",
+      "release": "https://github.com/foxynetapp/android/releases/tag/v1.2.0",
+      "checksums": "https://github.com/foxynetapp/android/releases/download/v1.2.0/SHA256SUMS",
+      "downloads": [
+        {
+          "label": "Most phones",
+          "variant": "ARM64",
+          "primary": true,
+          "url": "https://github.com/foxynetapp/android/releases/download/v1.2.0/foxy-v1.2.0-arm64-v8a.apk",
+          "bytes": 47734805
+        },
+        {
+          "label": "Unsure which chip you have?",
+          "variant": "Universal",
+          "primary": false,
+          "url": "https://github.com/foxynetapp/android/releases/download/v1.2.0/foxy-v1.2.0-universal.apk",
+          "bytes": 91369288
+        },
+        {
+          "label": "Emulators and some Chromebooks",
+          "variant": "x86_64",
+          "primary": false,
+          "url": "https://github.com/foxynetapp/android/releases/download/v1.2.0/foxy-v1.2.0-x86_64.apk",
+          "bytes": 50204911
+        }
+      ]
+    },
+    {
+      "id": "windows",
+      "requirements": "64-bit Windows",
+      "source": "https://github.com/foxynetapp/desktop",
+      "version": "v1.2.0",
+      "publishedAt": "2026-12-17T16:35:13Z",
+      "release": "https://github.com/foxynetapp/desktop/releases/tag/v1.2.0",
+      "checksums": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/SHA256SUMS",
+      "downloads": [
+        {
+          "label": "Installer",
+          "variant": "EXE",
+          "primary": true,
+          "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/foxy-setup-1.2.0-win-x64.exe",
+          "bytes": 43770530
+        },
+        {
+          "label": "Portable, no installation",
+          "variant": "ZIP",
+          "primary": false,
+          "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/foxy-portable-1.2.0-20cfe9e-win-x64.zip",
+          "bytes": 65843402
+        }
+      ]
+    },
+    {
+      "id": "linux",
+      "requirements": "Linux x86_64, glibc 2.39+",
+      "source": "https://github.com/foxynetapp/desktop",
+      "version": "v1.2.0",
+      "publishedAt": "2026-12-17T16:35:13Z",
+      "release": "https://github.com/foxynetapp/desktop/releases/tag/v1.2.0",
+      "checksums": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/SHA256SUMS",
+      "downloads": [
+        {
+          "label": "Run without installing",
+          "variant": "AppImage",
+          "primary": true,
+          "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/Foxy-1.2.0-x86_64.AppImage",
+          "bytes": 68446712
+        },
+        {
+          "label": "Ubuntu 24.04+ / Debian 13+",
+          "variant": "DEB",
+          "primary": false,
+          "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/foxy_1.2.0_amd64.deb",
+          "bytes": 53506286
+        },
+        {
+          "label": "Fedora 40+",
+          "variant": "RPM",
+          "primary": false,
+          "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/foxy-1.2.0-1.x86_64.rpm",
+          "bytes": 72286876
+        }
+      ]
+    }
+  ],
+  "core": "https://github.com/foxynetapp/core",
+  "subscription": {
+    "name": "Universal Subscription",
+    "acronym": "USUB",
+    "version": 1,
+    "status": "draft",
+    "specification": "https://github.com/foxynetapp/usub/blob/main/SPEC.md",
+    "schema": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto"
+  },
+  "protocols": [
+    {
+      "name": "VLESS",
+      "relatedTerms": [
+        "REALITY",
+        "XHTTP",
+        "Vision"
+      ],
+      "usubField": "vless",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L496",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "VMess",
+      "usubField": "vmess",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L514",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "Trojan",
+      "usubField": "trojan",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L532",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "Shadowsocks",
+      "relatedTerms": [
+        "SIP008"
+      ],
+      "usubField": "shadowsocks",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L544",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "Hysteria2",
+      "usubField": "hysteria2",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L834",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "Hysteria",
+      "usubField": "hysteria",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L861",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "TUIC",
+      "usubField": "tuic",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L891",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "AnyTLS",
+      "usubField": "anytls",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1181",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "Snell",
+      "usubField": "snell",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1111",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "NaiveProxy",
+      "usubField": "naive",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1134",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "SOCKS5",
+      "usubField": "socks",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L794",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "HTTP(S)",
+      "usubField": "http",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L815",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "SSH",
+      "usubField": "ssh",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1157",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "MASQUE",
+      "relatedTerms": [
+        "WARP"
+      ],
+      "usubField": "masque",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1283",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "WireGuard",
+      "relatedTerms": [
+        ".conf"
+      ],
+      "usubField": "wireguard",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L918",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "AmneziaWG",
+      "usubField": "amneziawg",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L947",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "OpenVPN",
+      "relatedTerms": [
+        ".ovpn"
+      ],
+      "usubField": "openvpn",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L971",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "OpenConnect",
+      "usubField": "openconnect",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1197",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "Tailscale",
+      "usubField": "tailscale",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1264",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "Tailcat",
+      "usubField": "tailcat",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1326",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "IKEv2",
+      "usubField": "ikev2",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1354",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "L2TP/IPsec",
+      "usubField": "l2tp",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1388",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "SSTP",
+      "usubField": "sstp",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1403",
+      "canConnect": {
+        "android": true,
+        "windows": true,
+        "linux": true
+      }
+    },
+    {
+      "name": "PPTP",
+      "usubField": "pptp",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1417",
+      "canConnect": {
+        "android": false,
+        "windows": true,
+        "linux": true
+      },
+      "androidNote": "Import and share only"
+    },
+    {
+      "name": "Tor",
+      "usubField": "tor",
+      "definition": "https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto#L1343",
+      "canConnect": {
+        "android": false,
+        "windows": false,
+        "linux": false
+      }
+    }
+  ]
+}

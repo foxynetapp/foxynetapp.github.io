@@ -1,0 +1,16 @@
+# Foxy (فاکسی)
+
+> Foxy is a free, open-source VPN client for Android, Windows and Linux from foxynetapp. It requires a server configuration or subscription. No VPN servers are included.
+
+## Guides
+
+- [راهنمای فارسی فاکسی](https://foxynetapp.github.io/index.md): دانلود، نصب، افزودن کانفیگ، عیب‌یابی و راهنمای پنل
+- [Foxy in English](https://foxynetapp.github.io/en/index.md): Downloads, installation, setup, troubleshooting and panel integration
+- [Foxy project data](https://foxynetapp.github.io/foxy.json): Releases, platform requirements, checksums, protocol support and USUB fields
+
+## Source and specifications
+
+- [Android](https://github.com/foxynetapp/android): Android client and releases
+- [Desktop](https://github.com/foxynetapp/desktop): Windows and Linux clients and releases
+- [foxy-core](https://github.com/foxynetapp/core/blob/main/docs/protocols.md): Shared Rust core and import formats
+- [Universal Subscription](https://github.com/foxynetapp/usub/blob/main/SPEC.md): USUB v1 draft for panel authors. A field in this schema does not imply client support.

@@ -13,6 +13,14 @@ Foxy is a free, open-source VPN client for the servers you already have. The sit
 | [Core](https://github.com/foxynetapp/core) | Shared Rust library for config parsing, validation and routing |
 | [USUB](https://github.com/foxynetapp/usub) | An open subscription format, schema and integration examples |
 
+## Text guides and project data
+
+Read the [Persian guide](docs/index.md) or [English guide](docs/en/index.md) for installation steps, troubleshooting and a protocol comparison. The [JSON catalog](https://foxynetapp.github.io/foxy.json) lists downloads and connection support by operating system. A USUB field can exist even when a client cannot connect with it.
+
+The build produces HTML, JSON-LD, Markdown and the JSON catalog from the same sources. Both pages link to their Markdown versions and an optional [llms.txt directory](https://foxynetapp.github.io/llms.txt). The [sitemap](https://foxynetapp.github.io/sitemap.xml) lists the two canonical HTML pages. Keep installation steps and links accessible without JavaScript.
+
+The site allows public crawling and explicitly permits [Bing grounding](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/). Training preferences are separate. See [Google’s controls](https://developers.google.com/search/docs/fundamentals/gen-ai-controls) for the distinction.
+
 ## Work on the site
 
 GitHub Pages publishes `docs/` from `main`. The Persian and English documents are generated from `src/`. Edit the shared styles, images and browser interactions in `docs/assets/`. Use Node.js 20 or newer and Python 3. There are no npm dependencies.
@@ -24,6 +32,8 @@ npm run preview
 ```
 
 Preview locally at [127.0.0.1:4173](http://127.0.0.1:4173/). Check both languages and commit the generated documents together with any source changes.
+
+After publishing substantive changes to both pages, run `npm run notify` once. It checks the deployed files against the local build before submitting the two canonical URLs to [IndexNow](https://www.indexnow.org/documentation). The 32-character text filename in `docs/` is a public verification file. A successful submission confirms receipt. Each search engine decides when to crawl and index the pages.
 
 For a client release, run `npm run refresh` to update `src/releases.json` from the two official repositories. Review any changes to installation instructions and protocol support. Run the build and tests again before committing. Update the [organization profile](https://github.com/foxynetapp/.github/blob/main/profile/README.md) download links for the new release, too.
 

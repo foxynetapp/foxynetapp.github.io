@@ -114,6 +114,7 @@ export function content(t) {
   ];
   const faq = [
     [
+      'servers',
       t('فاکسی خودش سرور یا کانفیگ رایگان داره؟', 'Does Foxy include free VPN servers?'),
       t(
         'نه. خود برنامه رایگان و متن‌بازه. برای اتصال به کانفیگ سرور خودت یا اشتراکی که از سرویس‌دهنده گرفتی نیاز داری. هزینهٔ اشتراک رو سرویس‌دهنده تعیین می‌کنه.',
@@ -121,6 +122,7 @@ export function content(t) {
       ),
     ],
     [
+      'v2ray',
       t('کانفیگ V2Ray رو کجا وارد کنم؟', 'Where do I paste a V2Ray config?'),
       t(
         'لینک VLESS یا VMess رو کپی کن. توی فاکسی «افزودن» و بعد «چسباندن لینک» رو بزن. پیش‌نمایش رو ببین و سرور رو اضافه کن. فایل JSON ایکس‌ری رو هم می‌تونی از «وارد کردن فایل» باز کنی.',
@@ -128,6 +130,7 @@ export function content(t) {
       ),
     ],
     [
+      'subscription',
       t(
         'لینک ساب چیه؟ با کانفیگ تکی چه فرقی داره؟',
         'How is a subscription link different from a single config?',
@@ -138,6 +141,7 @@ export function content(t) {
       ),
     ],
     [
+      'wireguard-openvpn',
       t('فایل وایرگارد یا OpenVPN رو چطور باز کنم؟', 'Can I import WireGuard or OpenVPN files?'),
       t(
         'توی «افزودن»، «وارد کردن فایل» رو بزن. برای وایرگارد فایل .conf و برای اوپن‌وی‌پی‌ان فایل .ovpn رو انتخاب کن. پیش‌نمایش رو بررسی کن و «افزودن سرور» رو بزن.',
@@ -145,6 +149,7 @@ export function content(t) {
       ),
     ],
     [
+      'transfer',
       t(
         'چطور کانفیگ رو از گوشی به کامپیوتر بفرستم؟',
         'How can I send a config from my phone to my computer?',
@@ -155,6 +160,7 @@ export function content(t) {
       ),
     ],
     [
+      'ping',
       t('پینگ دارم ولی چیزی باز نمی‌شه. چی رو چک کنم؟', 'Why do I get a ping but pages won’t load?'),
       t(
         'اول حجم و تاریخ اشتراکت رو چک کن. یه سرور دیگه رو امتحان کن. اگه فقط یه برنامه وصل نمی‌شه، قوانین مسیریابی و حالت ترافیک رو ببین. برای بررسی بیشتر، از پایین صفحهٔ اصلی گزارش اتصال رو باز کن. قبل از فرستادن گزارش، اطلاعات شخصی رو حذف کن.',
@@ -162,6 +168,7 @@ export function content(t) {
       ),
     ],
     [
+      'telegram',
       t(
         'چرا مرورگر وصله ولی تلگرام روی کامپیوتر وصل نمی‌شه؟',
         'Why does my browser work but Telegram on desktop doesn’t?',
@@ -172,6 +179,7 @@ export function content(t) {
       ),
     ],
     [
+      'iphone-mac',
       t('نسخهٔ آیفون یا مک هم داره؟', 'Is there an iPhone or Mac version?'),
       t(
         'فعلاً نسخه‌های رسمی فاکسی برای اندروید، ویندوز و لینوکس منتشر شدن. فایل APK روی آیفون نصب نمی‌شه.',
@@ -179,6 +187,7 @@ export function content(t) {
       ),
     ],
     [
+      'privacy',
       t('فاکسی چه اطلاعاتی می‌فرسته؟', 'What does Foxy send over the network?'),
       t(
         'فاکسی برای خودش حساب کاربری نمی‌خواد و دادهٔ آماری استفاده از برنامه نمی‌فرسته. برای اتصال، آپدیت اشتراک، تست‌ها و نمایش IP عمومی درخواست شبکه می‌فرسته. سیاست ثبت اطلاعات روی سرور به سرویس‌دهنده‌ات بستگی داره.',
@@ -186,5 +195,44 @@ export function content(t) {
       ),
     ],
   ];
-  return { platforms, steps, features, faq };
+
+  const title = t(
+    'دانلود فاکسی (Foxy) | کلاینت VPN اندروید، ویندوز و لینوکس',
+    'Download Foxy | VPN client for Android, Windows and Linux',
+  );
+  const description = t(
+    'دانلود مستقیم فاکسی، کلاینت رایگان و متن‌باز VPN برای اندروید، ویندوز و لینوکس. راهنمای نصب، وارد کردن کانفیگ V2Ray و وایرگارد، لینک ساب و مستندات USUB.',
+    'Get the free, open-source Foxy VPN client. Install on Android, Windows or Linux, import VLESS and WireGuard configs, or add USUB support to your panel.',
+  );
+  const intro = t(
+    'فاکسی (Foxy) یه کلاینت رایگان و متن‌باز VPN برای اندروید، ویندوز و لینوکسه. لینک ساب یا کانفیگ خودت رو اضافه کن و وصل شو.',
+    'Foxy is a free, open-source VPN client for Android, Windows and Linux. Add your own config or subscription link and connect.',
+  );
+  const needsConfig = t(
+    'فاکسی سرور آماده نداره. برای اتصال به کانفیگ یا اشتراک خودت نیاز داری.',
+    'Foxy doesn’t include servers. You’ll need your own config or subscription to connect.',
+  );
+  const core = t(
+    'هستهٔ مشترک فاکسی با Rust نوشته شده. لینک‌ها، لیست Base64، فایل‌های Xray JSON و SIP008 رو می‌خونه، قوانین مسیریابی رو اعمال می‌کنه و تنظیمات موتورهایی مثل Xray-core و sing-box رو می‌سازه.',
+    'The shared Rust core reads links, Base64 lists, Xray JSON and SIP008. It applies routing rules and builds configurations for engines including Xray-core and sing-box.',
+  );
+  const usub = t(
+    'با قالب باز USUB می‌تونی تنظیمات هر سرور، حجم مصرفی، تاریخ انقضا، DNS و قوانین مسیریابی رو یکجا به کلاینت بدی. خروجی پنل می‌تونه JSON یا Protobuf باشه.',
+    'USUB is an open subscription format for server settings, data usage, expiry, DNS and routing rules. Serve one JSON or Protobuf response from your panel.',
+  );
+  const integration = [
+    t(
+      'برای هر سرور یه شناسهٔ ثابت و یکتا بذار. توی هر آیتم فقط تنظیمات یک پروتکل رو بنویس. شناسهٔ سرور با شناسهٔ کاربر فرق داره.',
+      'Give each server a stable, unique ID. Set exactly one protocol config per server. Keep the server ID separate from the user ID.',
+    ),
+    t(
+      'لینک اشتراک رو روی HTTPS بده. اگه کلاینت توی هدر Accept فرمت USUB خواست، یکی از فرمت‌های درخواستی رو با Content-Type مطابق برگردون. برای کلاینت‌های قدیمی همون خروجی قبلی رو نگه دار.',
+      'Serve the subscription over HTTPS. When Accept requests USUB, return a supported requested format with the matching Content-Type. Keep the existing response for older clients.',
+    ),
+    t(
+      'لینک رو توی فاکسی اضافه کن. پیش‌نمایش و حجم رو ببین. بعد از تغییر حجم، ساب رو به‌روز کن و چک کن انتخاب سرور حفظ شده باشه.',
+      'Add the URL in Foxy and check the preview and quota. Update usage in the panel and refresh the subscription. Verify that your selected server stays the same.',
+    ),
+  ];
+  return { title, description, intro, needsConfig, platforms, steps, features, faq, core, usub, integration };
 }

@@ -33,6 +33,9 @@ function navigation() {
       if (link.hash === location.hash) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches('details[name="faq"]')) target.open = true;
+    if (target?.matches('.platform')) target.querySelector('details').open = true;
     for (const link of $$('.language')) link.hash = location.hash;
   }
   updateLinks();
