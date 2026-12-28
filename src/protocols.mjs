@@ -1,0 +1,38 @@
+// Line numbers refer to the pinned v1 draft, so the links stay useful after edits upstream.
+export const schema =
+  'https://github.com/foxynetapp/usub/blob/5429a51a1e67cc900238752381f65bb5580fbf29/proto/usub/v1/usub.proto';
+export const protocols = [
+  ['VLESS', 'vless', 496, 'REALITY · XHTTP · Vision', 'وی لس ویلس ریلیتی v2ray xray'],
+  ['VMess', 'vmess', 514, '', 'وی مس ویمس v2ray xray'],
+  ['Trojan', 'trojan', 532, '', 'تروجان'],
+  ['Shadowsocks', 'shadowsocks', 544, 'SIP008', 'شدوساکس شدو ساکس ss'],
+  ['Hysteria2', 'hysteria2', 834, '', 'هیستریا۲ هیستریا ۲ hy2'],
+  ['Hysteria', 'hysteria', 861, '', 'هیستریا'],
+  ['TUIC', 'tuic', 891, '', 'توئیک'],
+  ['AnyTLS', 'anytls', 1181],
+  ['Snell', 'snell', 1111],
+  ['NaiveProxy', 'naive', 1134],
+  ['SOCKS5', 'socks', 794, '', 'ساکس'],
+  ['HTTP(S)', 'http', 815, '', 'https'],
+  ['SSH', 'ssh', 1157],
+  ['MASQUE', 'masque', 1283, 'WARP', 'وارپ'],
+  ['WireGuard', 'wireguard', 918, '.conf', 'وایرگارد وایر گارد wg'],
+  ['AmneziaWG', 'amneziawg', 947, '', 'امنزیا awg'],
+  ['OpenVPN', 'openvpn', 971, '.ovpn', 'اوپن وی پی ان'],
+  ['OpenConnect', 'openconnect', 1197, '', 'اوپن کانکت'],
+  ['Tailscale', 'tailscale', 1264],
+  ['Tailcat', 'tailcat', 1326],
+  ['IKEv2', 'ikev2', 1354],
+  ['L2TP/IPsec', 'l2tp', 1388],
+  ['SSTP', 'sstp', 1403],
+  ['PPTP', 'pptp', 1417],
+  ['Tor', 'tor', 1343, '', 'تور'],
+].map(([name, key, line, hint = '', aliases = '']) => ({
+  name,
+  key,
+  line,
+  hint,
+  aliases,
+  android: !['pptp', 'tor'].includes(key),
+  desktop: key !== 'tor',
+}));

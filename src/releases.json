@@ -1,0 +1,54 @@
+{
+  "android": {
+    "tag": "v1.2.0",
+    "date": "2026-12-17T16:24:18Z",
+    "files": {
+      "arm": {
+        "url": "https://github.com/foxynetapp/android/releases/download/v1.2.0/foxy-v1.2.0-arm64-v8a.apk",
+        "size": 47734805
+      },
+      "universal": {
+        "url": "https://github.com/foxynetapp/android/releases/download/v1.2.0/foxy-v1.2.0-universal.apk",
+        "size": 91369288
+      },
+      "x86": {
+        "url": "https://github.com/foxynetapp/android/releases/download/v1.2.0/foxy-v1.2.0-x86_64.apk",
+        "size": 50204911
+      },
+      "sums": {
+        "url": "https://github.com/foxynetapp/android/releases/download/v1.2.0/SHA256SUMS",
+        "size": 355
+      }
+    }
+  },
+  "desktop": {
+    "tag": "v1.2.0",
+    "date": "2026-12-17T16:35:13Z",
+    "files": {
+      "setup": {
+        "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/foxy-setup-1.2.0-win-x64.exe",
+        "size": 43770530
+      },
+      "portable": {
+        "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/foxy-portable-1.2.0-20cfe9e-win-x64.zip",
+        "size": 65843402
+      },
+      "deb": {
+        "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/foxy_1.2.0_amd64.deb",
+        "size": 53506286
+      },
+      "rpm": {
+        "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/foxy-1.2.0-1.x86_64.rpm",
+        "size": 72286876
+      },
+      "appimage": {
+        "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/Foxy-1.2.0-x86_64.AppImage",
+        "size": 68446712
+      },
+      "sums": {
+        "url": "https://github.com/foxynetapp/desktop/releases/download/v1.2.0/SHA256SUMS",
+        "size": 625
+      }
+    }
+  }
+}

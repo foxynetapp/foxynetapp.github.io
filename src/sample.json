@@ -1,0 +1,18 @@
+{
+  "format": "usub",
+  "version": 1,
+  "lang": "en",
+  "limits": { "totalBytes": "10737418240" },
+  "servers": {
+    "items": [{
+      "id": "fra-01",
+      "display": { "name": "Frankfurt", "exitCountry": "DE" },
+      "vless": {
+        "address": "fra.example.org",
+        "port": 443,
+        "id": "00000000-0000-4000-8000-000000000001",
+        "stream": { "tls": { "serverName": "fra.example.org" } }
+      }
+    }]
+  }
+}
